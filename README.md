@@ -18,6 +18,30 @@ Select **Bot · n/10** at the top during play to change the rival's next move. C
 
 The game runs entirely in the browser. For offline play, extract the [repository ZIP](https://github.com/salemmorelli1/tradecraft-graph/archive/refs/heads/main.zip) and open `src/tradecraft_graph/web/index.html`. Keep the artwork, scripts and stylesheet alongside that file.
 
+## Nintendo Switch Pro Controller
+
+Connect via Bluetooth or a USB data cable. Open the game in a desktop browser, focus the tab and press and release a button. The first press connects the controller. Wait for the highlighted selection before pressing **A**.
+
+| Switch Pro | Action |
+| --- | --- |
+| Left stick / D-pad | Move focus or change the selected field with left and right |
+| A / B | Select / close a dialog or return to the primary action |
+| L / R | Cycle modes in setup, masks during play |
+| X | Focus difficulty in setup, switch between the ballroom and deductions in play |
+| Y | Focus the case number in setup, switch between clues and questions in play |
+| ZL / ZR | Step through controls in order, including question fields |
+| + / − | How to play / controller settings |
+
+On your first turn try **A** on Hint. Review the suggested question and press **A** again to spend points. Use **X** to inspect the grid and **A** to pin a cell. In Hot seat, release the button before passing the controller. The Timed clock continues in menus and after disconnection.
+
+Open the controller icon or press **−** outside a game dialog. If the browser identifies your Switch Pro as a generic gamepad, choose **Nintendo Switch Pro** under **Button layout**. The default Switch layout uses **A** on the right and **B** at the bottom. The standard preset uses the bottom button to select and the right button to go back.
+
+- **Check the sticks.** Release both sticks and choose **Center sticks**. Increase the dead zone if the dots drift. The right stick scrolls vertically.
+- **Remap an input.** Choose its row, release the buttons, then press the desired button or move a stick as shown. Reusing an input swaps the two assignments. Press Escape or choose **Cancel** to stop, or **Restore defaults** to start over. Changing layout resets button assignments.
+- **Reconnect.** Release the buttons and center the left stick. You can keep playing with a mouse or touch. If the browser blocks the controller in a downloaded copy, use the HTTPS game link above.
+
+Settings stay in browser storage when available. Each game keeps separate profiles for Switch and generic devices, mapping type and input counts. Two controllers with the same profile share settings. No controller IDs are saved. The automated [controller tests](scripts/controller_smoke.py) simulate standard and raw inputs in Chromium. Check the live bindings on your own hardware.
+
 ## Windows and Git Bash
 
 [Get the Git Bash launcher](scripts/05-tradecraft-graph.sh) or run the following in Git Bash. An existing checkout stays in place.
