@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <title>Midnight Masquerade · Tradecraft Graph</title>
+    <meta name="theme-color" content="#06171b" />
+    <meta
+      name="description"
+      content="Read the clues, pin four secret roles and beat a rival to three jewels. A free deduction game for one or two players."
+    />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./rules.js" defer></script>
+    <script src="./play.js" defer></script>
+  </head>
+  <body class="home">
+    <header>
+      <div class="wrap head">
+        <button class="brand" data-do="home" aria-label="Main menu">
+          <img src="./mark.svg" width="40" height="40" alt="" />Tradecraft Graph
+        </button>
+        <div class="tools">
+          <button id="liveLevel" class="tool" data-do="level" hidden></button>
+          <button data-do="help" class="tool" aria-label="How to play">
+            <span class="question">?</span
+            ><span class="tooltext">How to play</span>
+          </button>
+          <button
+            data-do="sound"
+            class="tool iconbutton"
+            id="sound"
+            aria-label="Enable sound"
+          ></button>
+          <a
+            class="tool iconbutton"
+            href="https://github.com/salemmorelli1/tradecraft-graph"
+            aria-label="View GitHub repository"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-16-2 20" /></svg
+          ></a>
+        </div>
+      </div>
+    </header>
+    <main id="menu" class="wrap">
+      <section class="welcome">
+        <div class="kicker"><i></i> A game of deduction <i></i></div>
+        <h1>Midnight<br /><em>Masquerade</em></h1>
+        <p class="tag">
+          Eight masks. Four secret roles. Uncover the cast before your rival
+          steals the third jewel.
+        </p>
+        <div class="lobby">
+          <div
+            id="modes"
+            class="modes"
+            role="group"
+            aria-label="Game mode"
+          ></div>
+          <div class="settings">
+            <div id="difficulty"></div>
+            <p id="modeInfo" hidden></p>
+          </div>
+          <div class="seedrow">
+            <label for="seed">Case number</label>
+            <div class="inputbox">
+              <input
+                id="seed"
+                type="text"
+                inputmode="numeric"
+                maxlength="9"
+                value="2026"
+                aria-describedby="seedHint"
+              /><button
+                id="roll"
+                data-do="roll"
+                aria-label="Random case number"
+                title="Random case number"
+              ></button>
+            </div>
+            <span id="seedHint">Same case, same cast</span>
+          </div>
+          <button class="gold wide" data-do="start" id="start">
+            Play against bot
+          </button>
+          <button
+            class="plain wide"
+            data-do="resume"
+            id="resume"
+            hidden
+          ></button>
+        </div>
+      </section>
+    </main>
+    <main id="game" class="wrap" hidden tabindex="-1"></main>
+    <div id="banner" role="status" aria-live="polite" hidden></div>
+    <dialog id="dialog" aria-labelledby="dialogTitle">
+      <div id="content"></div>
+    </dialog>
+    <noscript>Enable JavaScript to play Midnight Masquerade.</noscript>
+  </body>
+</html>
