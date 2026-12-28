@@ -8,8 +8,11 @@ WEB = ROOT / "src/tradecraft_graph/web"
 SITE = ROOT / "dist/site"
 FILES = (
     "index.html",
+    "controller.css",
+    "controller.js",
     "rules.js",
     "play.js",
+    "input.js",
     "style.css",
     "mark.svg",
     "ball.webp",

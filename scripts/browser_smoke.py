@@ -4,6 +4,7 @@ import os
 import sys
 from pathlib import Path
 
+from controller_smoke import controller
 from playwright.sync_api import Page, sync_playwright
 
 
@@ -125,5 +126,6 @@ if __name__ == "__main__":
         )
         try:
             check(browser.new_page(), target)
+            controller(browser.new_page(), target)
         finally:
             browser.close()

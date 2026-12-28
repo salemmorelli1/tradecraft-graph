@@ -472,6 +472,9 @@
  <p>Only whispers can lie. Each one has a 75% chance of being true. The grid updates the odds after each clue. A cross rules a mask out. A checkmark is proof. The cast count ignores guesses and whisper reliability.</p>
  <h3>Beat the rival</h3><p>You have 10 points each turn. Each action type works once per turn. Unspent points expire. At 75 alert a curtain shuts the Lantern and Guest book for the next turn, then removes 75 alert. The rival can block one question type with a veil, raise alert or leave a free clue by rushing.</p>
  <p>Every four steps cost you a jewel. Make your call before the rival takes the third jewel or you end turn ten. From eight steps the rival can finish in one move. You can change bot level from the top bar between moves.</p>
+ <h3>Switch Pro controls</h3>
+ <p>Press a button to connect, then use the controller icon or − to check your layout. The left stick or D-pad moves focus. A selects, B goes back and + opens this guide. ZL and ZR step through controls in order.</p>
+ <p>L and R cycle modes or masks. X focuses difficulty on the menu and toggles Deductions in play. Y selects the case number or switches between Clues and Investigate. Use left and right to edit a field and the right stick to scroll.</p>
  <h3>Other modes</h3><p><b>Hot seat</b> starts with the detective. Pass the device behind the curtain. Neither player sees the hidden cast. <b>Timed</b> opens seven envelopes with exact clues and a ten-minute clock. No bot, hints or automatic grid. Menus do not pause the clock.</p>
  <p>The same case number recreates the same cast. Replay to try a different strategy or roll the dice for a new puzzle.</p></div><button class="gold wide" data-do="close">Got it</button>`,
     );

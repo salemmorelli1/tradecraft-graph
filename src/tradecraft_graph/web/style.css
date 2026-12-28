@@ -1548,3 +1548,24 @@ summary {
     transition: none !important;
   }
 }
+
+/* Leave room for the controller shortcut at narrow widths. */
+@media (max-width: 430px) {
+  .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  .tools {
+    gap: 5px;
+  }
+}
+@media (max-width: 365px) {
+  .playing .tools a {
+    display: none;
+  }
+}
+@media (min-width: 741px) {
+  body:has(#padOpen.padOnline) #menu {
+    min-height: calc(100svh - 110px);
+  }
+}

@@ -15,8 +15,11 @@
     />
     <link rel="icon" href="./mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./controller.css" />
+    <script src="./controller.js" defer></script>
     <script src="./rules.js" defer></script>
     <script src="./play.js" defer></script>
+    <script src="./input.js" defer></script>
   </head>
   <body class="home">
     <header>
@@ -25,6 +28,7 @@
           <img src="./mark.svg" width="40" height="40" alt="" />Tradecraft Graph
         </button>
         <div class="tools">
+          <button id="padOpen" class="tool" aria-label="Controller settings"></button>
           <button id="liveLevel" class="tool" data-do="level" hidden></button>
           <button data-do="help" class="tool" aria-label="How to play">
             <span class="question">?</span
