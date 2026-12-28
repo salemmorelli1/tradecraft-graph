@@ -21,9 +21,7 @@ def build() -> None:
     SITE.mkdir(parents=True, exist_ok=True)
     extra = {p.name for p in SITE.iterdir()} - set(FILES) - {".nojekyll", ".git"}
     if extra:
-        raise SystemExit(
-            f"Remove unexpected build files before publishing: {sorted(extra)}"
-        )
+        raise SystemExit(f"Remove unexpected build files before publishing: {sorted(extra)}")
     for name in FILES:
         copyfile(WEB / name, SITE / name)
     (SITE / ".nojekyll").write_bytes(b"# Static game\n")
